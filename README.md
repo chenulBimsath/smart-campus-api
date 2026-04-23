@@ -9,7 +9,7 @@ The system manages:
 - Sensor Readings
 
 ## Github Repo 
-http://localhost:8080/smart-campus-api/api/v1
+https://github.com/chenulBimsath/smart-campus-api
 
 ## Base URL
 http://localhost:8080/smart-campus-api/api/v1
